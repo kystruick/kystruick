@@ -36,4 +36,4 @@ Saya terbuka untuk kolaborasi open source, diskusi AI dan machine learning, sert
 
 ## Aktivitas GitHub
 
-[Lihat kontribusi](https://github.com/kystruick?tab=overview#js-contribution-activity) · [Jelajahi repositori](https://github.com/kystruick?tab=repositories)
+[Lihat kontribusi](https://github.com/kystruick#js-contribution-activity) · [Jelajahi repositori](https://github.com/kystruick?tab=repositories)
