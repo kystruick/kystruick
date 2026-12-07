@@ -1,74 +1,39 @@
-# 👋 Halo, Saya Gading Rizky Maulana
+![Ilustrasi bento biru-ungu dengan grafik dan jaringan](assets/banner.svg)
 
-🚀 Aspiring AI Engineer | Mahasiswa Teknik Telekomunikasi | Tech Enthusiast  
+# Halo, saya Gading Rizky Maulana
 
----
+**Aspiring AI Engineer · Mahasiswa Teknik Telekomunikasi · Tech Enthusiast**
 
-## 👨‍💻 Tentang Saya
+Saya aktif belajar di **Dicoding Academy** sambil membangun portofolio proyek. Minat saya mencakup Artificial Intelligence, Machine Learning, Deep Learning, Software Development, serta Networking & System Design.
 
-Saya adalah mahasiswa **Teknik Telekomunikasi** yang memiliki minat besar dalam bidang:
+## Proyek dan latihan
 
-- 🤖 Artificial Intelligence  
-- 📊 Machine Learning  
-- 💻 Software Development  
-- 🌐 Networking & System Design
-- Deep Learning
+### AI dan data
 
-Saat ini saya aktif mengikuti program pembelajaran di **Dicoding Academy** untuk memperdalam kemampuan teknis dan membangun portofolio proyek nyata.
+- [Fundamental Deep Learning](https://github.com/kystruick/Latihan-Fundamental-Deep-Learning) · Notebook latihan deep learning.
+- [Feature Engineering](https://github.com/kystruick/Latihan-feature-engineer) · Latihan pengolahan fitur.
+- Proyek AI berikutnya · Segera hadir.
 
-Saya percaya bahwa teknologi berbasis data adalah masa depan, dan saya terus belajar untuk menjadi bagian dari transformasi tersebut.
+### Web, jaringan, dan Git
 
----
+- [Sistem Login HTML](https://github.com/kystruick/Aplikasi-Login#readme) · Dokumentasi alur login dan validasi masukan.
+- Simulasi jaringan komputer.
+- Latihan Git & GitHub Workflow.
 
-## 🛠 Tech Stack
+## Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Python](assets/python.svg)
+![HTML](assets/html.svg)
+![CSS](assets/css.svg)
+![MySQL](assets/mysql.svg)
+![Git](assets/git.svg)
 
----
+## Kolaborasi dan kontak
 
-## 🚀 Project Saya
+Saya terbuka untuk kolaborasi open source, diskusi AI dan machine learning, serta belajar dan membangun proyek bersama.
 
-- 🔐 Sistem Login HTML  
-- 🌐 Simulasi Jaringan Komputer  
-- 🔄 Latihan Git & GitHub Workflow  
-- 🤖 Project AI (Coming Soon 🚀)
+[LinkedIn](https://www.linkedin.com/in/gading-rizky-maulana-3276a1393) · [Email](mailto:gadingrizky28@gmail.com)
 
----
+## Aktivitas GitHub
 
-## 🤝 Kolaborasi
-
-Saya terbuka untuk:
-
-- 📌 Kolaborasi proyek open-source  
-- 📌 Diskusi seputar AI & Machine Learning  
-- 📌 Belajar dan membangun project bersama  
-
-Jika Anda tertarik untuk bekerja sama atau berdiskusi, jangan ragu untuk menghubungi saya!
-
----
-
-## 📫 Hubungi Saya
-
-- 🔗 LinkedIn: https://www.linkedin.com/in/gading-rizky-maulana-3276a1393  
-- 📧 Email: gadingrizky28@gmail.com  
-
----
-
-Terima kasih telah mengunjungi profil saya 🙌  
-
----
-
-## 📊 GitHub Statistics
-
-<p align="left">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kystruick&show_icons=true&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kystruick&layout=compact&theme=tokyonight"/>
-</p>
-
-<p align="left">
-  <img height="180em" src="https://streak-stats.demolab.com?user=kystruick&theme=tokyonight" />
-</p>
+[Lihat kontribusi](https://github.com/kystruick?tab=overview#contribution-activity) · [Jelajahi repositori](https://github.com/kystruick?tab=repositories)

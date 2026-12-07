@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="184" viewBox="0 0 760 184">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1731"/><stop offset="1" stop-color="#261941"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#75e4ff"/><stop offset="1" stop-color="#c8a6ff"/></linearGradient>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#80bcff" stop-opacity=".35"/><stop offset="1" stop-color="#80bcff" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#afc3ff" stroke-opacity=".15"/></pattern>
+    <clipPath id="panel"><rect x="18" y="18" width="438" height="148" rx="14"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { animation: glint 1.8s ease-out both; }
+      @keyframes glint {
+        from { stroke-dashoffset: .18; opacity: .85; }
+        to { stroke-dashoffset: -1; opacity: 0; }
+      }
+    }
+  </style>
+  <rect x=".5" y=".5" width="759" height="183" rx="23" fill="url(#bg)" stroke="#647bb2"/>
+  <g fill="#a5b5ff" fill-opacity=".09" stroke="#99ade8" stroke-opacity=".47">
+    <rect x="18" y="18" width="438" height="148" rx="14"/>
+    <rect x="470" y="18" width="272" height="72" rx="14"/>
+    <rect x="470" y="104" width="128" height="62" rx="14"/>
+    <rect x="612" y="104" width="130" height="62" rx="14"/>
+  </g>
+  <g clip-path="url(#panel)">
+    <path d="M18 18h438v148H18z" fill="url(#grid)"/>
+    <path d="M42 137 93 121 133 128 190 99 232 105 283 78 327 86 377 59 431 44v110H42Z" fill="url(#area)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 137 93 121 133 128 190 99 232 105 283 78 327 86 377 59 431 44" stroke="url(#line)" stroke-width="3.5"/>
+      <path class="trace" d="M42 137 93 121 133 128 190 99 232 105 283 78 327 86 377 59 431 44" pathLength="1" stroke-dasharray=".18 2" stroke="#eef8ff" stroke-width="5" opacity="0"/>
+    </g>
+    <g fill="#e7edff"><circle cx="190" cy="99" r="3.5"/><circle cx="283" cy="78" r="3.5"/><circle cx="431" cy="44" r="5"/></g>
+  </g>
+  <path d="m494 64 37-24 43 20 37-22 39 25 32-22 36 22M574 60l76 3h68M611 38l71 3" fill="none" stroke="#aab8ff" stroke-opacity=".65" stroke-width="2"/>
+  <g fill="#9de8ff">
+    <circle cx="494" cy="64" r="4"/><circle cx="574" cy="60" r="4"/><circle cx="650" cy="63" r="4"/><circle cx="718" cy="63" r="4"/>
+  </g>
+  <g fill="#d1baff"><circle cx="531" cy="40" r="4"/><circle cx="611" cy="38" r="4"/><circle cx="682" cy="41" r="4"/></g>
+  <path d="m521 125-10 10 10 10m28-20 10 10-10 10m-10-23-10 26" fill="none" stroke="#a6e7ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#cdb4ff"><rect x="649" y="137" width="12" height="11" rx="2"/><rect x="671" y="128" width="12" height="20" rx="2"/><rect x="693" y="120" width="12" height="28" rx="2"/></g>
+</svg>
