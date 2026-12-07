@@ -1,74 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="325" viewBox="0 0 760 325">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="324" viewBox="0 0 760 324">
   <defs>
-    <linearGradient id="edge">
-      <stop stop-color="#547ab5"/>
-      <stop offset=".52" stop-color="#785da9"/>
-      <stop offset="1" stop-color="#a35785"/>
-    </linearGradient>
-    <linearGradient id="type">
-      <stop stop-color="#a1c8ff"/>
-      <stop offset=".52" stop-color="#c9afff"/>
-      <stop offset="1" stop-color="#ffa6d9"/>
-    </linearGradient>
-    <linearGradient id="night" x2="1" y2="1">
-      <stop stop-color="#0e1830"/>
-      <stop offset="1" stop-color="#1b1128"/>
-    </linearGradient>
-    <radialGradient id="aurora">
-      <stop stop-color="#6d50b8" stop-opacity=".45"/>
-      <stop offset=".57" stop-color="#4f3b81" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#342454" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="planet" cx=".33" cy=".27" r=".75">
-      <stop stop-color="#a5aaff"/>
-      <stop offset=".27" stop-color="#6158b1"/>
-      <stop offset=".74" stop-color="#302857"/>
-      <stop offset="1" stop-color="#17152d"/>
-    </radialGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="758" height="323" rx="23"/></clipPath>
+    <linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b172e"/><stop offset=".49" stop-color="#11142d"/><stop offset="1" stop-color="#1d1029"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#85ddff"/><stop offset=".5" stop-color="#c5adff"/><stop offset="1" stop-color="#ff9dcb"/></linearGradient>
+    <radialGradient id="nebula"><stop stop-color="#7952cc" stop-opacity=".55"/><stop offset=".66" stop-color="#542b8d" stop-opacity=".23"/><stop offset="1" stop-color="#48266f" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="758" height="322" rx="23"/></clipPath>
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .glow { animation: drift 2.4s ease-out both; }
-      @keyframes drift {
-        from { transform: translate(-26px, 9px); opacity: .65; }
-        to { transform: translate(0, 0); opacity: 1; }
-      }
+      .nebula { animation: settle 2.5s ease-out both; }
+      @keyframes settle { from { opacity: .62; transform: translate(-33px,10px); } to {opacity: 1; transform: translate(0,0);} }
     }
   </style>
-  <rect x=".75" y=".75" width="758.5" height="323.5" rx="23" fill="url(#night)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="758.5" height="322.5" rx="23" fill="url(#night)" stroke="url(#accent)" stroke-opacity=".7" stroke-width="1.5"/>
   <g clip-path="url(#frame)">
-    <ellipse class="glow" cx="643" cy="162" rx="275" ry="231" fill="url(#aurora)"/>
-    <g fill="#bcd4ff" opacity=".62">
-      <circle cx="88" cy="29" r="1"/><circle cx="196" cy="54" r="1.1"/><circle cx="348" cy="27" r="1.2"/>
-      <circle cx="465" cy="62" r="1.1"/><circle cx="520" cy="43" r="1.4"/><circle cx="580" cy="80" r="1"/>
-      <circle cx="632" cy="31" r="1.4"/><circle cx="664" cy="68" r="1.1"/><circle cx="708" cy="53" r="1.3"/>
-      <circle cx="730" cy="184" r="1.2"/><circle cx="670" cy="239" r="1"/><circle cx="712" cy="291" r="1.5"/>
-      <circle cx="579" cy="303" r="1.3"/><circle cx="382" cy="303" r="1"/><circle cx="251" cy="293" r="1.2"/>
+    <ellipse class="nebula" cx="509" cy="163" rx="333" ry="211" fill="url(#nebula)"/>
+    <g fill="#c4d4ff">
+      <circle cx="209" cy="135" r="0.85" opacity="0.64"/>
+      <circle cx="633" cy="310" r="0.85" opacity="0.22"/>
+      <circle cx="237" cy="55" r="1.15" opacity="0.22"/>
+      <circle cx="542" cy="46" r="0.85" opacity="0.64"/>
+      <circle cx="416" cy="168" r="0.65" opacity="0.64"/>
+      <circle cx="438" cy="197" r="0.65" opacity="0.64"/>
+      <circle cx="714" cy="93" r="0.65" opacity="0.64"/>
+      <circle cx="553" cy="269" r="0.85" opacity="0.38"/>
+      <circle cx="168" cy="260" r="1.15" opacity="0.64"/>
+      <circle cx="311" cy="22" r="0.85" opacity="0.22"/>
+      <circle cx="203" cy="227" r="0.65" opacity="0.38"/>
+      <circle cx="331" cy="246" r="0.65" opacity="0.38"/>
+      <circle cx="56" cy="250" r="1.15" opacity="0.22"/>
+      <circle cx="569" cy="194" r="0.85" opacity="0.38"/>
+      <circle cx="198" cy="82" r="1.15" opacity="0.22"/>
+      <circle cx="640" cy="149" r="0.85" opacity="0.64"/>
+      <circle cx="523" cy="245" r="0.85" opacity="0.22"/>
+      <circle cx="321" cy="135" r="0.85" opacity="0.22"/>
+      <circle cx="138" cy="86" r="1.15" opacity="0.22"/>
+      <circle cx="702" cy="42" r="1.15" opacity="0.64"/>
+      <circle cx="539" cy="128" r="0.85" opacity="0.38"/>
+      <circle cx="664" cy="280" r="1.15" opacity="0.64"/>
+      <circle cx="148" cy="175" r="1.15" opacity="0.38"/>
+      <circle cx="77" cy="294" r="1.15" opacity="0.22"/>
+      <circle cx="476" cy="188" r="0.65" opacity="0.64"/>
+      <circle cx="525" cy="175" r="1.15" opacity="0.38"/>
+      <circle cx="735" cy="14" r="0.65" opacity="0.64"/>
+      <circle cx="519" cy="243" r="1.15" opacity="0.22"/>
+      <circle cx="271" cy="17" r="1.15" opacity="0.38"/>
+      <circle cx="472" cy="195" r="0.65" opacity="0.38"/>
+      <circle cx="337" cy="70" r="0.65" opacity="0.22"/>
+      <circle cx="23" cy="303" r="0.65" opacity="0.22"/>
+      <circle cx="732" cy="21" r="0.65" opacity="0.38"/>
+      <circle cx="93" cy="220" r="0.85" opacity="0.64"/>
+      <circle cx="541" cy="232" r="0.85" opacity="0.64"/>
+      <circle cx="379" cy="264" r="0.65" opacity="0.64"/>
+      <circle cx="29" cy="25" r="1.15" opacity="0.64"/>
+      <circle cx="28" cy="72" r="0.65" opacity="0.22"/>
+      <circle cx="67" cy="293" r="0.85" opacity="0.38"/>
+      <circle cx="45" cy="66" r="1.15" opacity="0.22"/>
+      <circle cx="484" cy="206" r="0.85" opacity="0.64"/>
+      <circle cx="273" cy="148" r="0.65" opacity="0.64"/>
+      <circle cx="372" cy="217" r="0.85" opacity="0.22"/>
+      <circle cx="294" cy="305" r="1.15" opacity="0.38"/>
+      <circle cx="323" cy="178" r="0.85" opacity="0.22"/>
+      <circle cx="145" cy="93" r="0.85" opacity="0.64"/>
+      <circle cx="740" cy="177" r="0.65" opacity="0.38"/>
+      <circle cx="120" cy="206" r="1.15" opacity="0.64"/>
+      <circle cx="411" cy="157" r="0.85" opacity="0.22"/>
+      <circle cx="426" cy="33" r="0.65" opacity="0.22"/>
+      <circle cx="97" cy="61" r="1.15" opacity="0.22"/>
+      <circle cx="717" cy="118" r="1.15" opacity="0.38"/>
+      <circle cx="699" cy="21" r="0.85" opacity="0.38"/>
+      <circle cx="32" cy="196" r="1.15" opacity="0.38"/>
+      <circle cx="596" cy="81" r="0.85" opacity="0.38"/>
+      <circle cx="461" cy="46" r="0.85" opacity="0.64"/>
+      <circle cx="529" cy="195" r="0.65" opacity="0.22"/>
+      <circle cx="186" cy="191" r="1.15" opacity="0.22"/>
+      <circle cx="309" cy="231" r="1.15" opacity="0.64"/>
+      <circle cx="34" cy="125" r="0.65" opacity="0.38"/>
     </g>
-    <g transform="translate(658 157)" opacity=".68">
-      <circle r="59" fill="url(#planet)" stroke="#a6a0f9" stroke-width="1.4"/>
-      <ellipse rx="92" ry="24" transform="rotate(-26)" fill="none" stroke="#a9a5ff" stroke-width="1.6"/>
-      <ellipse rx="111" ry="36" transform="rotate(-26)" fill="none" stroke="#ab8edd" stroke-opacity=".48"/>
-      <circle cx="76" cy="-46" r="4" fill="#f6b6db"/>
-      <path d="M-12 -84v14m-7-7h14" fill="none" stroke="#b0d7ff" stroke-width="1.5" stroke-linecap="round"/>
+    <g stroke="url(#accent)" fill="none" opacity=".37">
+      <ellipse cx="380" cy="225" rx="352" ry="70" transform="rotate(-10 380 225)"/>
+      <ellipse cx="380" cy="225" rx="374" ry="83" transform="rotate(-10 380 225)"/>
+      <ellipse cx="380" cy="225" rx="396" ry="96" transform="rotate(-10 380 225)"/>
     </g>
-    <path d="M42 67h51" stroke="url(#type)" stroke-width="3.5" stroke-linecap="round"/>
-    <g font-family="system-ui, Segoe UI, sans-serif">
-      <text x="42" y="53" fill="#c6baff" font-size="21" letter-spacing="3" font-weight="650">ENGINEERING PORTFOLIO</text>
-      <text x="42" y="128" fill="#faf8ff" font-size="51" font-weight="750">Gading Rizky Maulana</text>
-      <text x="42" y="175" fill="url(#type)" font-size="35" font-weight="750">AI &amp; Software Engineering</text>
-      <text x="42" y="220" fill="#eff0fa" font-size="25" font-weight="500">Building intelligent systems</text>
-      <g fill="#111c34" stroke="url(#edge)">
-        <rect x="42" y="253" width="113" height="40" rx="10"/>
-        <rect x="166" y="253" width="193" height="40" rx="10"/>
-        <rect x="370" y="253" width="128" height="40" rx="10"/>
-        <rect x="509" y="253" width="69" height="40" rx="10"/>
-      </g>
-      <g fill="#eef0ff" font-size="20" font-weight="650" text-anchor="middle">
-        <text x="98.5" y="280">AI Agents</text><text x="262.5" y="280">Data Engineering</text>
-        <text x="434" y="280">Automation</text><text x="543.5" y="280">IoT</text>
-      </g>
+    <g fill="#b6d8ff"><circle cx="69" cy="270" r="3"/><circle cx="702" cy="130" r="3"/><circle cx="643" cy="210" r="3.2"/></g>
+    <rect x="71" y="36" width="618" height="230" rx="22" fill="#0b1023" fill-opacity=".56" stroke="#8899e7" stroke-opacity=".24"/>
+    <g font-family="system-ui, Segoe UI, sans-serif" text-anchor="middle">
+      <text x="380" y="80" font-size="21" font-weight="700" letter-spacing="3" fill="#c8ccff">AI &amp; SOFTWARE ENGINEERING</text>
+      <text x="380" y="145" font-size="53" font-weight="780" fill="#fcfaff">Gading Rizky Maulana</text>
+      <text x="380" y="193" font-size="33" font-weight="720" fill="url(#accent)">From AI agents to connected systems</text>
+      <text x="380" y="234" font-size="20" font-weight="570" fill="#e3e6fa">Automation · Data Engineering · Mobile &amp; IoT</text>
+      <text x="380" y="297" font-size="17" letter-spacing="1.5" font-weight="650" fill="#d2d9f9">TELECOMMUNICATIONS ENGINEERING  /  INDONESIA</text>
     </g>
   </g>
 </svg>

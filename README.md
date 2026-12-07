@@ -1,80 +1,132 @@
-# ![Gading Rizky Maulana — AI & Software Engineering](assets/engineering-hero.svg)
+# ![Gading Rizky Maulana — AI, software, and connected systems](assets/engineering-hero.svg)
 
-I’m a Telecommunications Engineering student working on **AI agents, data engineering, software automation, and IoT**. My projects connect models and devices to applications through APIs, data validation, and testing.
+**I build intelligent systems that connect AI models, APIs, data workflows, and devices.** I’m a Telecommunications Engineering student in Indonesia. My work spans retrieval and automation pipelines, payment sandboxes, OCR-backed mobile apps, and embedded systems.
 
-[Selected projects](#selected-engineering-projects) · [Public code](#public-code) · [Credentials](#credentials-and-programs) · [Contact](#contact)
+[Featured work](#featured-projects) · [Project directory](#engineering-project-directory) · [Credentials](#certifications--achievements) · [GitHub activity](#github-activity) · [Get in touch](#contact)
 
-## Selected engineering projects
+## Proof of work
 
-[![ECOLA — Payment & data engineering](assets/ecola.svg)](#ecola)
-[![GARCON — AI agent & automation](assets/garcon.svg)](#garcon-affiliate-system)
+[![91.9 out of 100 — calculated IBM SkillsBuild final-project rubric score](assets/skillsbuild.svg)](#certifications--achievements)
+[![GitHub activity — public contribution calendar and repositories](assets/proof-github.svg)](#github-activity)
+[![IBM Hackathon — Langflow prototype, participant](assets/proof-hackathon.svg)](#experience--programs)
+[![OCR to mobile — VICO and ThermoScan, tested with synthetic inputs](assets/proof-applied.svg)](#vico-thermometer-ocr)
 
-[![VICO OCR — Computer vision & APIs](assets/vico.svg)](#vico-thermometer-ocr)
-[![HydroSense — IoT & embedded systems](assets/hydrosense.svg)](#hydrosense)
+## Featured projects
 
-[![IBM SkillsBuild × Hacktiv8 — 91.9 / 100 calculated from rubric scores](assets/skillsbuild.svg)](#credentials-and-programs)
+[![ECOLA — Payment, backend, data and IoT systems](assets/ecola.svg)](#ecola)
+[![GARCON Affiliate — AI and business automation](assets/garcon.svg)](#garcon-affiliate)
+[![VICO Thermometer OCR — Computer vision and API integration](assets/vico.svg)](#vico-thermometer-ocr)
+[![ThermoScan Mobile — Mobile web client and API contracts](assets/thermoscan.svg)](#thermoscan-mobile)
+[![IBM AI Agent for Data Analysis — Applied AI final project](assets/ibm-agent.svg)](#ibm-ai-agent-for-data-analysis)
+[![HydroSense — ESP32 and sensor-system design](assets/hydrosense.svg)](#hydrosense)
 
 ### ECOLA
 
-**Payment and data engineering · Capstone · Sandbox and synthetic QA**
-<br>My work covers a payout and reconciliation workflow in Xendit Test Mode, alongside file-based data contracts, validators, and synthetic QA fixtures. The payment project uses a double-entry ledger and checks provider status against internal records.
+**Capstone · Sandbox and simulation** — I worked on a payout workflow that reconciles provider status against a double-entry ledger in Xendit Test Mode. The broader project includes backend foundations, file-based data validation, and a deterministic IoT digital twin.
 
-### GARCON Affiliate System
+**Stack:** TypeScript, PostgreSQL, Python, Xendit Test Mode. [ECOLA workstreams](#ecola-workstreams)
 
-**AI agents and automation · Tested prototype**
-<br>I worked on a Langflow workflow for generating affiliate-content drafts and routing them through human review. Validation used synthetic inputs and local dry runs.
+### GARCON Affiliate
+
+**Tested prototype** — I worked on a Langflow pipeline that turns affiliate inputs into draft content and routes drafts through human review. Validation used local runs and synthetic data.
+
+**Stack:** Langflow, Python, Ollama. [AI and developer tooling](#ai-and-developer-tooling)
 
 ### VICO Thermometer OCR
 
-**Computer vision and backend · API prototype**
-<br>I worked on a FastAPI interface for thermometer images and readings, with a mock inference adapter for contract testing. Validation covered synthetic images. Real-device and model performance remain open.
+**API prototype** — I worked on a FastAPI interface that accepts thermometer images and returns structured readings. Mock inference and synthetic image tests exercised the API and downstream client contract. Live inference on physical devices remains unverified.
+
+**Stack:** Python, FastAPI, SQLAlchemy, OCR. [PLN-related and applied engineering](#pln-related-and-applied-engineering)
+
+### ThermoScan Mobile
+
+**Tested mobile web prototype** — An inspection UI connects to VICO through an HTTP client so temperature readings can be reviewed in a mobile workflow. Contract and preflight tests covered the web integration. Native builds and device testing remain open.
+
+**Stack:** JavaScript, REST APIs, Node.js tests, Capacitor reference configuration. [PLN-related and applied engineering](#pln-related-and-applied-engineering)
+
+### IBM AI Agent for Data Analysis
+
+**Assessed academic final project** — I completed the IBM SkillsBuild × Hacktiv8 course project in applied AI and data analysis. Feasibility, innovation, system design, and impact were assessed separately. [Project rubric](#certifications--achievements)
 
 ### HydroSense
 
-**IoT and embedded systems · Academic project**
-<br>An ESP32-based hydroponics monitoring project focused on sensor acquisition and embedded-system design. Hardware validation is pending confirmation.
+**Academic design** — An ESP32 hydroponics-monitoring project focused on sensor acquisition and embedded-system design. Hardware validation remains unconfirmed.
 
-### More engineering work
+**Stack:** ESP32, embedded design, sensor interfaces. [Connected systems](#connected-systems)
 
-- **ThermoScan Mobile** · Mobile web client for VICO. Work includes the inspection UI and HTTP API integration with contract tests. Native builds and physical-device checks remain open.
-- **AgentCore** · Portable toolkit for AI-assisted engineering workflows, with skills, project context, an installer, and validation checks.
-- **Pulseframe UGC Studio** · Offline browser application for planning short-form ads, editing draft scripts, and managing creative assets. A packaged version passed local browser QA.
-- **IBM AI Onboarding Assistant** · Hackathon team prototype using Langflow, retrieval-augmented generation, Gemini, and Astra DB. My work included developing the onboarding workflow.
-- **AI Agent for Data Analysis** · IBM SkillsBuild × Hacktiv8 course final project, assessed on feasibility, innovation, architecture, and impact.
+## Engineering project directory
 
-## Public code
+### ECOLA workstreams
 
-[![Deep Learning Submission — Academic project](assets/deep-learning.svg)](https://github.com/kystruick/Submission-Fundamental-Deep-Learning)
-[![Feature Engineering — Data preparation notebook](assets/feature-engineering.svg)](https://github.com/kystruick/Latihan-feature-engineer)
+- **ECOLA Payment** · Payouts, ledger, provider status, and reconciliation in a payment sandbox.
+- **ECOLA Core** · Capstone backend foundations and application flows in prototype development.
+- **ECOLA IoT** · Deterministic device simulation and a digital twin using synthetic inputs.
+- **ECOLA Data Engineering** · File-based data contracts, validators, and synthetic QA fixtures.
 
-## Credentials and programs
+### AI and developer tooling
+
+- **GARCON Affiliate** · Draft generation and human review in a Langflow automation prototype.
+- **AgentCore** · Portable skills, reusable project context, and an installer with local validation checks.
+- **IBM AI Agent for Data Analysis** · Assessed course final project in AI agents and data analysis.
+- **IBM AI Onboarding Assistant** · Team hackathon prototype for retrieval-based onboarding using Langflow, Gemini, and Astra DB.
+- **Pulseframe UGC Studio** · Offline web app for ad planning and script editing. Its packaged release passed local browser QA.
+
+### PLN-related and applied engineering
+
+- **Website PLN** · Web application collaboration and local build verification. The reviewed changes remain local.
+- **PLN Dashboard** · Recovered dashboard implementation and CI-validated review branch.
+- **Smart Panel** · Monitoring dashboard prototype for temperature, humidity, voltage, and door status, using synthetic readings.
+- **VICO Thermometer OCR** · Computer-vision API prototype tested with mock inference and synthetic images.
+- **ThermoScan Mobile** · Mobile inspection UI and HTTP client with API contract tests.
+- **SiMoTH UI Prototype** · Seven-screen mobile inspection flow for temperature and humidity using synthetic examples.
+- **Webscr** · React portal and sign-in flow with a local session API and synthetic account.
+- **SiMagang** · Historical variant of the PLN website, preserved locally.
+
+### Connected systems
+
+- **HydroSense** · ESP32 hydroponics-monitoring design.
+- **ECOLA IoT Digital Twin** · TypeScript simulation for repeatable device scenarios.
+
+**Public code:** [Repository index](https://github.com/kystruick?tab=repositories) · [Deep Learning academic submission](https://github.com/kystruick/Submission-Fundamental-Deep-Learning) · [Feature Engineering notebook](https://github.com/kystruick/Latihan-feature-engineer). The featured case summaries describe projects with private or unpublished source.
+
+## Experience & programs
+
+- **Applied engineering, PLN-related projects** · Project work across web interfaces, monitoring, OCR, and mobile integration.
+- **IBM Hackathon** · Participant and contributor to a Langflow-based team prototype.
+- **AWS AI Academy 2026** · Basic and Beginner coursework completed per my records. Certificate claim pending.
+- **DBS Foundation Coding Camp** · AI Engineer pathway completion per my records.
+- **MBKM AI Engineer** · Reported academic credit conversion of 18 SKS.
+
+## Certifications & achievements
 
 **IBM SkillsBuild University Education × Hacktiv8 Indonesia**
-<br>Certificate of Accomplishment for **Data – AI Agent for Data Analysis** · October 27, 2026 · 9 hours.
+<br>Certificate of Accomplishment for **Data - AI Agent for Data Analysis** · October 27, 2026 · 9 hours.
 
-**91.9 / 100** is a weighted calculation from the four final-project rubric scores below. The official certificate records course completion.
+The course certificate records completion. **91.9 / 100** is my weighted calculation from the four final-project rubric criteria:
 
-- **Completeness & Feasibility** · 92 / 100, weighted at 40%
-- **Creativity & Innovation** · 91 / 100, weighted at 25%
-- **System Design & Architecture** · 93 / 100, weighted at 15%
-- **Background & Impact** · 92 / 100, weighted at 20%
+- **Completeness & Feasibility** · 92 / 100 at 40%
+- **Creativity & Innovation** · 91 / 100 at 25%
+- **System Design & Architecture** · 93 / 100 at 15%
+- **Background & Impact** · 92 / 100 at 20%
 
-### Other programs
+## Technologies by domain
 
-- **AWS AI Academy 2026** · Basic and Beginner levels completed. Certificate claim pending.
-- **DBS Foundation Coding Camp** · AI Engineer pathway completed.
-- **MBKM AI Engineer** · Reported credit conversion of 18 SKS.
-- **IBM Hackathon** · Participant and Langflow project contributor.
+![AI and data](assets/tech-ai.svg) ![Backend and web](assets/tech-backend.svg) ![Mobile and vision](assets/tech-mobile.svg) ![IoT and embedded](assets/tech-iot.svg) ![Engineering tools](assets/tech-tools.svg)
 
-## Technical toolkit
+- **AI and data** · Python, Langflow, RAG, Gemini, Astra DB, data validation
+- **Backend and web** · TypeScript, Node.js, React, FastAPI, PostgreSQL, REST APIs
+- **Mobile and vision** · JavaScript, mobile web, Capacitor reference configuration, OCR
+- **IoT and embedded** · ESP32, sensors, telemetry, digital-twin simulation
+- **Engineering tools** · Git, GitHub Actions, contract testing, synthetic QA
 
-- **AI agents and automation** · Langflow, RAG, Gemini, Astra DB, workflow review
-- **Data and software engineering** · Python, TypeScript, PostgreSQL, REST APIs, data contracts, synthetic QA
-- **Computer vision and mobile** · OCR, FastAPI, mobile web, Capacitor reference configuration
-- **IoT and embedded systems** · ESP32, sensor acquisition, telemetry concepts
+## GitHub activity
+
+[![Snake animation over a snapshot of my public GitHub contribution calendar](assets/contribution-snake.svg)](https://github.com/kystruick#js-contribution-activity)
+
+[View activity on GitHub](https://github.com/kystruick#js-contribution-activity) · [Browse public repositories](https://github.com/kystruick?tab=repositories)
 
 ## Contact
 
-I’m open to collaboration on applied AI, data systems, and software projects.
+I’m open to applied AI and software engineering collaborations, especially work that connects models, data, and devices to a usable application.
 
-[LinkedIn](https://www.linkedin.com/in/gading-rizky-maulana-3276a1393) · [Email](mailto:gadingrizky28@gmail.com) · [GitHub activity](https://github.com/kystruick#js-contribution-activity)
+[LinkedIn](https://www.linkedin.com/in/gading-rizky-maulana-3276a1393) · [Email](mailto:gadingrizky28@gmail.com) · [GitHub](https://github.com/kystruick)
