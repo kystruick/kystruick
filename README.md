@@ -54,12 +54,10 @@ I’m a Telecommunications Engineering student working on **AI agents, data engi
 
 **91.9 / 100** is a weighted calculation from the four final-project rubric scores below. The official certificate records course completion.
 
-| Rubric criterion | Score | Weight |
-| --- | ---: | ---: |
-| Completeness & Feasibility | 92 / 100 | 40% |
-| Creativity & Innovation | 91 / 100 | 25% |
-| System Design & Architecture | 93 / 100 | 15% |
-| Background & Impact | 92 / 100 | 20% |
+- **Completeness & Feasibility** · 92 / 100, weighted at 40%
+- **Creativity & Innovation** · 91 / 100, weighted at 25%
+- **System Design & Architecture** · 93 / 100, weighted at 15%
+- **Background & Impact** · 92 / 100, weighted at 20%
 
 - **AWS AI Academy 2026** · Basic and Beginner levels completed. Certificate claim pending.
 - **DBS Foundation Coding Camp** · AI Engineer pathway completed.
