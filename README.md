@@ -59,6 +59,8 @@ I’m a Telecommunications Engineering student working on **AI agents, data engi
 - **System Design & Architecture** · 93 / 100, weighted at 15%
 - **Background & Impact** · 92 / 100, weighted at 20%
 
+### Other programs
+
 - **AWS AI Academy 2026** · Basic and Beginner levels completed. Certificate claim pending.
 - **DBS Foundation Coding Camp** · AI Engineer pathway completed.
 - **MBKM AI Engineer** · Reported credit conversion of 18 SKS.
